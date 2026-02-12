@@ -6,7 +6,5 @@ public class clase {
 
 		System.out.println("Bom dia!");
 		
-		System.out.println("Boa noite!");
-		
 	}
 }
